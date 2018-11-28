@@ -33,7 +33,7 @@ Oops. It looks like we can't trust anything, yet.
 
 Now there are two ways: one is to review crates by ourselves. Let's try this.
 
-User picks one dependency, goes to that directory (eg. /home/dpc/.cargo/registry/src/github.com-1ecc6299db9ec823/unicode-width-0.1.5) and just thoroughly review the code.
+User picks one dependency, goes to that directory (eg. `/home/dpc/.cargo/registry/src/github.com-1ecc6299db9ec823/unicode-width-0.1.5`) and just thoroughly reviews the code.
 
 After that we mark this package as trusted (in our opinion):
 
