@@ -39,7 +39,7 @@ After that we mark this package as trusted (in users opinion at least):
 
 
 ```
-$ cargo trust project toml
+$ cargo trust project toml 0.4.6
 Updating registry `https://github.com/rust-lang/crates.io-index`
 Enter passphrase to unlock:
 ```
