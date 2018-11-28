@@ -111,8 +111,7 @@ After that user can do:
 $ cargo trust db update
 ```
 
-This will go and do a `git pull` from urls of all other users that we directly or indirectly trust.
-
+This will go and do a `git pull` from urls of all other users that we directly or indirectly trust, as thus "download updates": new reviews.
 
 
 By a combination of doing own reviews, and finding other people worth trusting, eventually `cargo trust verify` will pass and all dependencies will become trusted.
