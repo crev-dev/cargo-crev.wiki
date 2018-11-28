@@ -66,6 +66,8 @@ CvaxS-vqZNe5UdjrRlgRApuaDf9TAAX5sG4CioxMGEw96moxxoTmkRkFXWxoTDTnGuhsRUB4f6VPmZPM
 
 What happened here is that `cargo trust` calculated a recursive digest of the whole package, and signed it with the private key corresponding to `I4auyA-q5FlkkcqpmD9rp8Xe1pvsA_7hLWZgzDJVS44=`.
 
+It's worth noting that user can also do `cargo trust distrust <project> [<version>]` to flag that there's something wrong with it, and it should not be trusted.
+
 After that user can do:
 
 ```
@@ -101,3 +103,18 @@ PQiQ5mGJQEPULqRiSToIyIgrX2e0uRfjNPrJWA9ZuxKiMZG_quJp_sFXQCs37yFW7eeoYApK56cCCixN
 -----END CODE REVIEW TRUST-----
 ```
 
+After that user can do:
+
+```
+$ cargo trust db update
+```
+
+This will go and do a `git pull` from urls of all other users that we directly or indirectly trust.
+
+
+
+By a combination of doing own reviews, and finding other people worth trusting, eventually `cargo trust verify` will pass and all dependencies will become trusted.
+
+There is much more details that I've omitted. Eg. there are different trust levels, and one is able to specify trust level requirements. Eg. "trust packages that are trusted by at least N other people (or me)". 
+
+But that's basically the idea for minimum lovable product: `cargo trust`, that could cover the whole Rust ecosystem with an impenetrable web of trust in a scalable way.
