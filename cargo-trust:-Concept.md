@@ -86,7 +86,7 @@ If the user finds some they think are trustworthy, they can:
 $ cargo trust id kVgB_A8HT1jWzNS6Me0hdJS0Z62wxzS5Cpil4BbgEQQ=
 ```
 
-In a way similar to `cargo trust project`, this will ask for signing private key password, allow user to add some comments and other fields and produce this:
+In a way similar to `cargo trust project`, this will ask for  private key password, allow user to add some comments and other fields, and produce the final artifact:
 
 ```
 -----BEGIN CODE REVIEW TRUST-----
@@ -102,6 +102,8 @@ trust: medium
 PQiQ5mGJQEPULqRiSToIyIgrX2e0uRfjNPrJWA9ZuxKiMZG_quJp_sFXQCs37yFW7eeoYApK56cCCixNLS3_DQ==
 -----END CODE REVIEW TRUST-----
 ```
+
+a signed proof of trust.
 
 After that user can do:
 
