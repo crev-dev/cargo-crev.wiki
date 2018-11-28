@@ -76,7 +76,7 @@ $ cargo trust git push
 
 which will publish the review by doing `git push` to `https://github.com/dpc/trust` - url associated with my id.
 
-If `cargo trust verify` is re-run, the status of `toml` will change now. `cargo verify` will look up proof database and see that the recursive digest of `toml` package content is reviewed, and cryptoghraphically signed by us. And we can trust ourseleves!
+If `cargo trust verify` is re-run, the status of `toml` will change to `trusted` now. `cargo verify` will look up proof database and see that the recursive digest of `toml` package content is reviewed, and cryptoghraphically signed by us. And we can trust ourselves!
 
 User can keep reviewing packages, or can go online and look for other users and organizations that are using `cargo trust` (or `crev` - the name of the underlying library/project).
 
