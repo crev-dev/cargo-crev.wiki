@@ -71,7 +71,7 @@ It's worth noting that user can also do `cargo trust distrust <project> [<versio
 After that user can do:
 
 ```
-$ cargo trust git push
+$ cargo trust db git push
 ```
 
 which will publish the review by doing `git push` to `https://github.com/dpc/trust` - url associated with my id.
