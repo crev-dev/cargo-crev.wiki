@@ -44,7 +44,7 @@ Updating registry `https://github.com/rust-lang/crates.io-index`
 Enter passphrase to unlock:
 ```
 
-A password protecting our private key is required. Then user is able to edit the project review just like in `git commit`. Comment can be added, and some details changed.
+A password protecting our private key is required. Then user is able to edit the details of project review in a way  similar to commit message in `git commit`. Comment can be added, and some details altered.
 
 The whole thing records the something like the following in our proof database:
 
