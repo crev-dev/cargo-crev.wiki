@@ -1,3 +1,7 @@
+**Edit**: This document is already a bit stale. Details still change. The project
+was renamed to `cargo-crev` and is actually in a workable state. Best way to get a good
+understanding of it, is to just give it a try.
+
 So I started `crev` as an language and ecosystem agnostic tool for code review.
 
 I played with it for a while, and explored the possibilities. I think I've now settled on some core mechanisms, and as I am working towards a `cargo-trust` - a self contained tool for reviewing and signing packages for Rust. It will depend on `crev-lib` and `core-data` libraries, but for the user it will be a self-contained tool.
