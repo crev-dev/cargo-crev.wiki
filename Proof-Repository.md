@@ -20,7 +20,8 @@ If you're using `cargo crev`:
 cargo crev fetch url <https://repository_url>
 ```
 
-will downloaded the whole *Repository* to `crev's` local cache, and `cargo fetch all` will update all downloaded *Repositories*
+will download the whole *Repository* to `crev's` local cache. Use `cargo fetch all` to periodically update all downloaded *Proof Repositories*
+
 
 ## FAQ
 
