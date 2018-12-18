@@ -12,6 +12,21 @@ If you're a github user, go to https://github.com/new , enter `crev-proofs` as *
 
 Now you can copy&paste the URL into `cargo crev new id` when it prompts for it.
 
+## How can I use *Proof Repositories*
+
+If you're using `cargo crev`:
+
+```
+cargo crev fetch url <https://repository_url>
+```
+
+will downloaded the whole *Repository* to `crev's` local cache, and `cargo fetch all` will update all downloaded *Repositories*
+
+## FAQ
+
+### Can multiple CrevIDs share the same *Proof Repositires*?
+
+Yes. If you need multiple IDs, you can still publish them under the same URL.
 
 ## More help
 
