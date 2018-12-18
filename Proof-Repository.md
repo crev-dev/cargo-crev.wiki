@@ -28,7 +28,7 @@ will downloaded the whole *Repository* to `crev's` local cache, and `cargo fetch
 
 Yes. If you need multiple IDs, you can still publish them under the same URL.
 
-### Do I need to fork #Proof Repositories* of other users?
+### Do I need to fork *Proof Repositories* of other users?
 
 No. This is unnecessary and doesn't achieve anything.
 
