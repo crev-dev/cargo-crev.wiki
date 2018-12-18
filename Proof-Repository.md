@@ -1,8 +1,8 @@
 ## What is *Proof Repository*
 
-*Proof Repository* is just publicly available git repository where you publish your reviews and other *proofs* (documents created by `crev`). This way other users can find and fetch them, and keep getting updates in the future.
+*Proof Repository* is just publicly available git repository where Crev users publish their reviews and other *proofs* (documents created by `crev`). This way other users can find and download them, and also fetch updates in the future.
 
-Every user is supposed to create one for themselves.
+Every Crev user is supposed to create one (or more) *Proof Repository* for themselves.
 
 ## How to create a *Proof Repository*
 
