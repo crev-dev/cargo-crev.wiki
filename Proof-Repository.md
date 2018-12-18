@@ -6,6 +6,8 @@ Every user is supposed to create one for themselves.
 
 ## How to create a *Proof Repository*
 
+Just like any other git repository.
+
 If you're a github user, go to https://github.com/new , enter `crev-proofs` as *Repository name*, and click *Create repository* button. Congratulations.
 
 Now you can copy&paste the URL into `cargo crev new id` when it prompts for it.
