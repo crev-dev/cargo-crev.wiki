@@ -1,5 +1,8 @@
 To help people bootstrap and find other users reviewing crates, we collect links to Proof Repositories. Feel free to add yours.
 
+Use `crev fetch url <url>` subcommand
+to import. 
+
 
 * https://github.com/dpc/crev-proofs/
 * https://framagit.org/antoyo/crev-proofs
