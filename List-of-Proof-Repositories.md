@@ -3,3 +3,4 @@ To help people bootstrap and find other users reviewing crates, we collect links
 
 * https://github.com/dpc/crev-proofs/
 * https://framagit.org/antoyo/crev-proofs
+* https://github.com/hirschenberger/crev-proofs.git
