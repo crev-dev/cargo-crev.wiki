@@ -7,3 +7,4 @@ to import.
 * https://github.com/dpc/crev-proofs/
 * https://framagit.org/antoyo/crev-proofs
 * https://github.com/hirschenberger/crev-proofs.git
+* https://github.com/Detegr/crev-proofs
