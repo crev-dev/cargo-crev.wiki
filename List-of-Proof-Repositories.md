@@ -8,3 +8,4 @@ to import.
 * https://framagit.org/antoyo/crev-proofs
 * https://github.com/hirschenberger/crev-proofs.git
 * https://github.com/Detegr/crev-proofs
+* https://github.com/repi/crev-proofs.git
