@@ -3,9 +3,9 @@ To help people bootstrap and find other users reviewing crates, we collect links
 Use `crev fetch url <url>` subcommand to import. 
 
 
-* https://github.com/dpc/crev-proofs/
+* https://github.com/dpc/crev-proofs
 * https://framagit.org/antoyo/crev-proofs
-* https://github.com/hirschenberger/crev-proofs.git
+* https://github.com/hirschenberger/crev-proofs
 * https://github.com/Detegr/crev-proofs
-* https://github.com/repi/crev-proofs/
+* https://github.com/repi/crev-proofs
 * https://github.com/bjorn3/crev-proofs
