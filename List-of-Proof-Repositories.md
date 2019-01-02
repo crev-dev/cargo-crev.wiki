@@ -10,3 +10,4 @@ Use `crev fetch url <url>` subcommand to import.
 * https://github.com/repi/crev-proofs
 * https://github.com/bjorn3/crev-proofs
 * https://github.com/vi/crev-proofs
+* https://github.com/mglax/crev-proofs
