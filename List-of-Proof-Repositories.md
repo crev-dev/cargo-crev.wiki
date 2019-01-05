@@ -12,3 +12,4 @@ Use `crev fetch url <url>` subcommand to import.
 * https://github.com/vi/crev-proofs
 * https://github.com/mglax/crev-proofs
 * https://github.com/sgeisler/crev-proofs
+* https://github.com/otavio/crev-proofs
