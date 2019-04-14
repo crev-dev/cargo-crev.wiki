@@ -9,7 +9,12 @@ Use `cargo crev fetch url <url>` subcommand to import.
 
 # Pre-v0.6 repositories
 
-In version 0.6 we've changed cryptographic primitives into more inter-operable ones. Unfortunately this means that old identities are now invalid. Use `cargo crev import proof` to mass-convert old reviews to new identity.
+In version 0.6 we've changed cryptographic primitives into more inter-operable ones. Unfortunately this means that old identities are now invalid. Use `cargo crev import proof` to mass-convert old reviews to new identity. Eg.
+
+```
+cd ~/.config/crev/proofs
+read -sr CREV_PASSPHRASE && cat (find . -name '*.proof.crev' -type f) | cargo crev import proof
+```
 
 The following links will probably lead to reviews created by old-format IDs. Please move them above once they have been converted.
 
