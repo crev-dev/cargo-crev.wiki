@@ -5,6 +5,14 @@ Use `cargo crev fetch url <url>` subcommand to import.
 <!-- URLs are wrapped as code to help copy'n'pasting, since GitHub removes the https:// prefix -->
 
 * `https://github.com/dpc/crev-proofs` # [link](https://github.com/dpc/crev-proofs)
+
+
+# Pre-v0.6 repositories
+
+In version 0.6 we've changed cryptographic primitives into more inter-operable ones. Unfortunately this means that old identities are now invalid. Use `cargo crev import proof` to mass-convert old reviews to new identity.
+
+The following links will probably lead to reviews created by old-format IDs. Please move them above once they have been converted.
+
 * `https://framagit.org/antoyo/crev-proofs` # [link](https://framagit.org/antoyo/crev-proofs)
 * `https://github.com/hirschenberger/crev-proofs` # [link](https://github.com/hirschenberger/crev-proofs)
 * `https://github.com/Detegr/crev-proofs` # [link](https://github.com/Detegr/crev-proofs)
