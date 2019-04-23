@@ -2,6 +2,8 @@
 
 A package review can optionally include an advisory. That marks this specific version to contain an important fix, that should urge users of previous versions to upgrade.
 
+## Explanation
+
 Example of a package review containing an advisory:
 
 ```
@@ -31,3 +33,18 @@ comment: "https://github.com/RustSec/advisory-db/blob/master/crates/base64/RUSTS
 `critical` should be set to true when the advisory of particular important (typically: security fix).
 
 Both advisories itself and `critical` field in particular are left for the authors and community to decide on. Overusing them might lead to people distrusting the author altogether.
+
+## Usage
+
+With `cargo crev` a review can be set to include advisory with:
+
+```
+cargo crev review --advisory major [name [version]]
+```
+
+Advisories will be displayed in `cargo crev verify deps` view under its own column. They can also be queried manually with:
+
+```
+cargo crev query advisory [name [version]]
+```
+
