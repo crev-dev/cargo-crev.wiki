@@ -28,11 +28,13 @@ advisory:
 comment: "https://github.com/RustSec/advisory-db/blob/master/crates/base64/RUSTSEC-2017-0004.toml"
 ```
 
+This review marks Rust crate `base64` in version `0.5.2` as containing an important fix to an issue potentially in all previous versions.
+
 `affected` sets the range of versions that might have been affected. `major` means "all previous releases in the same major cycle"
 
 `critical` should be set to true when the advisory of particular important (typically: security fix).
 
-Both advisories itself and `critical` field in particular are left for the authors and community to decide on. Overusing them might lead to people distrusting the author altogether.
+Both advisories itself and `critical` field in particular are left for the authors and community to develop good standards on. Overusing them might lead to people distrusting the author altogether.
 
 ## Usage
 
