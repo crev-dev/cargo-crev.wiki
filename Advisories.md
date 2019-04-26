@@ -41,7 +41,7 @@ Both advisories itself and `critical` field in particular are left for the autho
 With `cargo crev` a review can be set to include advisory with:
 
 ```
-cargo crev review --advisory major [name [version]]
+cargo crev advise major [name [version]]
 ```
 
 Advisories will be displayed in `cargo crev verify deps` view under its own column. They can also be queried manually with:
