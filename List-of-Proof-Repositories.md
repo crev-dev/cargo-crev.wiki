@@ -5,7 +5,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 <!-- URLs are wrapped as code to help copy'n'pasting, since GitHub removes the https:// prefix -->
 
 * `https://github.com/dpc/crev-proofs` # [link](https://github.com/dpc/crev-proofs)
-
+* `https://github.com/oherrala/crev-proofs` # [link](https://github.com/oherrala/crev-proofs)
 
 # Pre-v0.6 repositories
 
