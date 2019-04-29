@@ -37,4 +37,12 @@ cargo crev verify deps  --for-id <rootID>
 
 can be used in the CI pipeline (and other places) to perform trust
 verification from the perspective of the root identity. Other configuration
-options would define the exact details required for passing the verification.
+options would define the exact details required for passing the verification,
+like number of reviews required, their thoroughness, understanding etc.
+
+
+## Help us help you
+
+We're hopping that bigger entities could become a backbone of the ecosystems. 
+We're very interested in improving `crev` project to be more suitable for organizations.
+Please create a github issue, or contact us on gitter channel to discuss your needs. 
