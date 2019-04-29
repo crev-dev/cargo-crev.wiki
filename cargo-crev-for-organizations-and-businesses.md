@@ -24,6 +24,11 @@ and submit them for adding to the WoT.
 A shared git repository can be used for all identities within the organization,
 or each individual can use their own git repository to publish their reviews.
 
+Depending on the company policy proofs created by individual contributors could
+be internal, or publicly available. Sharing code reviews with wider community
+would be a proof of serious approach to security, and a form of giving back
+to the community.
+
 ## CI pipeline
 
 ```
