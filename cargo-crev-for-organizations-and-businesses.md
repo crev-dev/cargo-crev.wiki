@@ -1,6 +1,6 @@
 While at the moment of writing, `cargo-crev` is still under active development,
 it was being developed from the begging with a goal of supporting businesses
-and any larger organizations.
+and larger organizations.
 
 This document describes the general recommended approach.
 
