@@ -5,7 +5,7 @@
 [Join crev gitter channel](https://gitter.im/dpc/crev) and let's talk! Or feel free
 to start hacking!
 
-#### What about other identity systems (PGP, Salty, etc.)
+#### What about other identity systems (PGP, Salty, etc.)?
 
 The design is open for adding support for PGP, Salty, Keybase and whatever else as
 identify systems.
