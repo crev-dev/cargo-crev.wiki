@@ -1,4 +1,10 @@
 
+
+> I would like to help or I'm looking for help.
+
+[Join crev gitter channel](https://gitter.im/dpc/crev) and let's talk! Or feel free
+to start hacking!
+
 > What about other identity systems (PGP, Salty, etc.)
 
 Design is open for adding support for PGP, Salty, Keybase, and whatever else in the future.
@@ -18,7 +24,3 @@ Also: systems like PGP that don't carry enough information. Just because you
 verified that someones PGP really belong to them, doesn't mean you trust their
 code review judgment. But the identity/singing system could be reused.
 
-> I would like to help
-
-[Join crev gitter channel](https://gitter.im/dpc/crev) and let's talk! Or feel free
-to start hacking!
