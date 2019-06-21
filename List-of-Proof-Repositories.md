@@ -6,6 +6,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 
 * `https://github.com/dpc/crev-proofs` # [link](https://github.com/dpc/crev-proofs)
 * `https://github.com/oherrala/crev-proofs` # [link](https://github.com/oherrala/crev-proofs)
+* `https://github.com/Canop/crev-proofs` # [link](https://github.com/Canop/crev-proofs)
 
 # Pre-v0.6 repositories
 
