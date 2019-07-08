@@ -8,6 +8,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 * `https://github.com/oherrala/crev-proofs` # [link](https://github.com/oherrala/crev-proofs)
 * `https://github.com/Canop/crev-proofs` # [link](https://github.com/Canop/crev-proofs)
 * `https://github.com/Mark-Simulacrum/crev-proofs` # [link](https://github.com/Mark-Simulacrum/crev-proofs)
+* `https://github.com/kornelski/crev-proofs` # [link](https://github.com/kornelski/crev-proofs)
 
 # Pre-v0.6 repositories
 
@@ -29,4 +30,3 @@ The following links will probably lead to reviews created by old-format IDs. Ple
 * `https://github.com/mglax/crev-proofs` # [link](https://github.com/mglax/crev-proofs)
 * `https://github.com/sgeisler/crev-proofs` # [link](https://github.com/sgeisler/crev-proofs)
 * `https://github.com/otavio/crev-proofs` # [link](https://github.com/otavio/crev-proofs)
-* `https://github.com/kornelski/crev-proofs` # [link](https://github.com/kornelski/crev-proofs)
