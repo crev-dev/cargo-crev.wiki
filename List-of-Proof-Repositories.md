@@ -9,6 +9,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 * `https://github.com/Canop/crev-proofs` # [link](https://github.com/Canop/crev-proofs)
 * `https://github.com/Mark-Simulacrum/crev-proofs` # [link](https://github.com/Mark-Simulacrum/crev-proofs)
 * `https://github.com/kornelski/crev-proofs` # [link](https://github.com/kornelski/crev-proofs)
+* `https://gitlab.com/KonradBorowski/crev-proofs` # [link](https://gitlab.com/KonradBorowski/crev-proofs)
 
 # Pre-v0.6 repositories
 
