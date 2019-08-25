@@ -11,6 +11,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 * `https://github.com/kornelski/crev-proofs` # [link](https://github.com/kornelski/crev-proofs)
 * `https://gitlab.com/KonradBorowski/crev-proofs` # [link](https://gitlab.com/KonradBorowski/crev-proofs)
 * `https://github.com/BurntSushi/crev-proofs` # [link](https://github.com/BurntSushi/crev-proofs)
+* `https://github.com/qnighy/crev-proofs` # [link](https://github.com/qnighy/crev-proofs)
 # Pre-v0.6 repositories
 
 In version 0.6 we've changed cryptographic primitives into more inter-operable ones. Unfortunately this means that old identities are now invalid. Use `cargo crev import proof` to mass-convert old reviews to new identity. Eg.
