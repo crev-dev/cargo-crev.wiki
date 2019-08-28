@@ -15,7 +15,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 * `https://github.com/programmerjake/crev-proofs` # [link](https://github.com/programmerjake/crev-proofs)
 
 
-Additionally, we now get (a list of all people who forked the `crev-proofs` template](https://github.com/crev-dev/crev-proofs/network/members)
+Additionally, we now get [a list of all people who forked the `crev-proofs` template](https://github.com/crev-dev/crev-proofs/network/members)
 
 # Pre-v0.6 repositories
 
