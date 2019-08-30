@@ -13,6 +13,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 * `https://github.com/BurntSushi/crev-proofs` # [link](https://github.com/BurntSushi/crev-proofs)
 * `https://github.com/qnighy/crev-proofs` # [link](https://github.com/qnighy/crev-proofs)
 * `https://github.com/programmerjake/crev-proofs` # [link](https://github.com/programmerjake/crev-proofs)
+* `https://github.com/kpcyrd/crev-proofs` # [link](https://github.com/kpcyrd/crev-proofs)
 
 
 Additionally, we now get [a list of all people who forked the `crev-proofs` template](https://github.com/crev-dev/crev-proofs/network/members)
