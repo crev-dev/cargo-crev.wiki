@@ -1,6 +1,6 @@
 To help people bootstrap and find other users reviewing crates, we collect links to Proof Repositories. Feel free to add yours.
 
-Use `cargo crev fetch url <url>` subcommand to import. 
+Use `cargo crev repo fetch url <url>` subcommand to import. 
 
 <!-- URLs are wrapped as code to help copy'n'pasting, since GitHub removes the https:// prefix -->
 
@@ -17,6 +17,7 @@ Use `cargo crev fetch url <url>` subcommand to import.
 * `https://github.com/MaulingMonkey/crev-proofs` # [link](https://github.com/MaulingMonkey/crev-proofs)
 * `https://gitlab.com/phgsng/crev-proofs` # [link](https://gitlab.com/phgsng/crev-proofs)
 * `https://github.com/vorner/crev-proofs` # [link](https://github.com/vorner/crev-proofs)
+* `https://github.com/zoechi/crev-proofs` # [link](https://github.com/zoechi/crev-proofs)
 
 Additionally, we now get [a list of all people who forked the `crev-proofs` template](https://github.com/crev-dev/crev-proofs/network/members)
 
