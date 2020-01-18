@@ -1,1 +1,1 @@
-[Moved to new location](https://github.com/crev-dev/crev/wiki/Proof-Repository)
+[Moved to new location](https://github.com/crev-dev/crev/wiki/Proof-Repository) <- Click here
