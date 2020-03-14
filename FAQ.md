@@ -40,3 +40,9 @@ Verification is then run as
 cargo crev crate verify --all-features --for-id <ID>
 ```
 which will give an unsuccessful return value unless all crates that are depended on have received sufficient review. You may want to adjust cost, redundancy and thoroughness requirements according to your expectations.
+
+#### Can I review my own crates?
+
+Yes, and you are encouraged to, with the same care as you review other crates. Someone who trusts you to review will trust you to rate your own crates as well.
+
+Some additionally material on the topic [can be found in issue #27](https://github.com/crev-dev/cargo-crev/issues/276).
