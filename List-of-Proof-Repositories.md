@@ -4,7 +4,7 @@ Use `cargo crev repo fetch url <url>` subcommand to import.
 
 <!-- URLs are wrapped as code to help copy'n'pasting, since GitHub removes the https:// prefix -->
 
-* `https://gitlab.com/crev-dev/auto-crev-proofs` # [link](https://gitlab.com/crev-dev/auto-crev-proofs) - automated repo collecting other user IDs and trusting them with `level: none` **RECOMMENDED quick way to discover a lot of other users**
+* `https://gitlab.com/crev-dev/auto-crev-proofs` # [link](https://gitlab.com/crev-dev/auto-crev-proofs) - automated repo collecting other IDs and trusting them with `level: none` **RECOMMENDED quick way to discover a lot of other users**
 * `https://github.com/dpc/crev-proofs` # [link](https://github.com/dpc/crev-proofs)
 * `https://github.com/oherrala/crev-proofs` # [link](https://github.com/oherrala/crev-proofs)
 * `https://github.com/Canop/crev-proofs` # [link](https://github.com/Canop/crev-proofs)
