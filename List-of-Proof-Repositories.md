@@ -4,11 +4,11 @@ Use `cargo crev repo fetch url <url>` subcommand to import.
 
 ## cargo_crev_web
 
-A comprehensive list of repos is here: <https://web.crev.dev/cargo_crev_web/authors/>  
-Click on the author's name opens more details including the commands to fetch the repo and add author to trusted.  
+A comprehensive list of all repos is here: <https://web.crev.dev/cargo_crev_web/authors/>  
+Click on the author's name to open more details, including the commands to fetch the repo and add author to trusted.  
 <a href="https://web.crev.dev/cargo_crev_web/authors"><img src="https://user-images.githubusercontent.com/31509965/83480917-27fd3780-a4ba-11ea-86c2-eace5ce04cdf.png" width="350">  <img src="https://user-images.githubusercontent.com/31509965/83481034-609d1100-a4ba-11ea-864b-1727689b2ae6.png" width="270">
 </a>
-## List of repos
+## List of repositories
 
 <!-- URLs are wrapped as code to help copy'n'pasting, since GitHub removes the https:// prefix -->
 
