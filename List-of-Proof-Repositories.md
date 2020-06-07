@@ -2,7 +2,7 @@ To help people bootstrap and find other users reviewing crates, we collect links
 
 Use `cargo crev repo fetch url <url_to_public_proof_repo>` subcommand to import. 
 
-## cargo_crev_web
+## Rust reviews on web.crev.dev
 
 A comprehensive list of all repos is here: <https://web.crev.dev/rust-reviews/authors/>  
 Click on the author's name to open more details, including the commands to fetch the repo and add author to trusted.  
