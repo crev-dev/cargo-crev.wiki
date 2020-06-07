@@ -6,8 +6,11 @@ Use `cargo crev repo fetch url <url_to_public_proof_repo>` subcommand to import.
 
 A comprehensive list of all repos is here: <https://web.crev.dev/rust-reviews/authors/>  
 Click on the author's name to open more details, including the commands to fetch the repo and add author to trusted.  
-<a href="https://web.crev.dev/cargo_crev_web/authors"><img src="https://user-images.githubusercontent.com/31509965/83480917-27fd3780-a4ba-11ea-86c2-eace5ce04cdf.png" width="350">  <img src="https://user-images.githubusercontent.com/31509965/83481034-609d1100-a4ba-11ea-864b-1727689b2ae6.png" width="270">
+<a href="https://web.crev.dev/rust-reviews/authors"><img src="https://user-images.githubusercontent.com/31509965/83480917-27fd3780-a4ba-11ea-86c2-eace5ce04cdf.png" width="350">  <img src="https://user-images.githubusercontent.com/31509965/83481034-609d1100-a4ba-11ea-864b-1727689b2ae6.png" width="270">  
 </a>
+The list fetches regularly from auto-crev-proofs: automated repo collection.  
+When a repo is added to auto-crev-proofs in one hour it will be also in rust-reviews.  
+
 ## List of repositories
 
 <!-- URLs are wrapped as code to help copy'n'pasting, since GitHub removes the https:// prefix -->
