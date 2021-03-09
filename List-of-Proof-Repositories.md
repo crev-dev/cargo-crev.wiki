@@ -1,15 +1,33 @@
-To help people bootstrap and find other users reviewing crates, we collect links to Proof Repositories. Feel free to add yours.
+To help people bootstrap and find other users reviewing crates, we collect links to Proof Repositories. Feel free to add your repo to the list below.
 
-Use `cargo crev repo fetch url <url_to_public_proof_repo>` subcommand to import. 
+The easy way to trust a user is:
+
+```bash
+cargo crev trust #url_to_a_public_proof_repo#
+```
+
+e.g. to trust the authors of `cargo-crev`:
+
+```bash
+cargo crev trust --level medium https://github.com/dpc/crev-proofs https://github.com/kornelski/crev-proofs
+```
+
+You can also quickly discover and list other users with:
+
+```bash
+cargo crev repo fetch url https://gitlab.com/crev-dev/auto-crev-proofs
+cargo crev repo fetch all
+cargo crev id query all
+```
 
 ## Rust reviews on web.crev.dev
 
-A comprehensive list of all repos is here: <https://web.crev.dev/rust-reviews/authors/>  
+[A comprehensive list of all crev users on web.crev.dev](https://web.crev.dev/rust-reviews/authors/)
+
 Click on the author's name to open more details, including the commands to fetch the repo and add author to trusted.  
+
 <a href="https://web.crev.dev/rust-reviews/authors"><img src="https://user-images.githubusercontent.com/31509965/83480917-27fd3780-a4ba-11ea-86c2-eace5ce04cdf.png" width="350">  <img src="https://user-images.githubusercontent.com/31509965/83481034-609d1100-a4ba-11ea-864b-1727689b2ae6.png" width="270">  
 </a>
-The list fetches regularly from auto-crev-proofs: automated repo collection.  
-When a repo is added to auto-crev-proofs in one hour it will be also in rust-reviews.  
 
 ## List of repositories
 
