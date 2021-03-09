@@ -40,24 +40,3 @@ When a repo is added to auto-crev-proofs in one hour it will be also in rust-rev
 
 
 Additionally, we now get [a list of all people who forked the `crev-proofs` template on GitHub](https://github.com/crev-dev/crev-proofs/network/members) (and [on GitLab](https://gitlab.com/crev-dev/crev-proofs/-/forks)).
-
-# Pre-v0.6 repositories
-
-In version 0.6 we've changed cryptographic primitives into more inter-operable ones. Unfortunately this means that old identities are now invalid. Use `cargo crev import proof` to mass-convert old reviews to new identity. Eg.
-
-```
-cd ~/.config/crev/proofs
-read -sr CREV_PASSPHRASE && cat (find . -name '*.proof.crev' -type f) | cargo crev import proof
-```
-
-The following links will probably lead to reviews created by old-format IDs. Please move them above once they have been converted.
-
-* `https://framagit.org/antoyo/crev-proofs` # [link](https://framagit.org/antoyo/crev-proofs)
-* `https://github.com/hirschenberger/crev-proofs` # [link](https://github.com/hirschenberger/crev-proofs)
-* `https://github.com/Detegr/crev-proofs` # [link](https://github.com/Detegr/crev-proofs)
-* `https://github.com/repi/crev-proofs` # [link](https://github.com/repi/crev-proofs)
-* `https://github.com/bjorn3/crev-proofs` # [link](https://github.com/bjorn3/crev-proofs)
-* `https://github.com/vi/crev-proofs` # [link](https://github.com/vi/crev-proofs)
-* `https://github.com/mglax/crev-proofs` # [link](https://github.com/mglax/crev-proofs)
-* `https://github.com/sgeisler/crev-proofs` # [link](https://github.com/sgeisler/crev-proofs)
-* `https://github.com/otavio/crev-proofs` # [link](https://github.com/otavio/crev-proofs)
