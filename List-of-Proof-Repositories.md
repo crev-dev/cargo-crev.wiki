@@ -56,6 +56,7 @@ Click on the author's name to open more details, including the commands to fetch
 * `https://github.com/roblabla/crev-proofs` # [link](https://github.com/roblabla/crev-proofs)
 * `https://github.com/tokcum/crev-proofs` # [link](https://github.com/tokcum/crev-proofs)
 * `https://github.com/yvt/crev-proofs` # [link](https://github.com/yvt/crev-proofs)
+* `https://github.com/derekdreery/crev-proofs` # [link](https://github.com/derekdreery/crev-proofs)
 
 
 Additionally, we now get [a list of all people who forked the `crev-proofs` template on GitHub](https://github.com/crev-dev/crev-proofs/network/members) (and [on GitLab](https://gitlab.com/crev-dev/crev-proofs/-/forks)).
