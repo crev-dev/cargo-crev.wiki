@@ -22,7 +22,7 @@ cargo crev id query all
 
 ## Rust reviews on web.crev.dev
 
-[A comprehensive list of all crev users on web.crev.dev](https://web.crev.dev/rust-reviews/authors/)
+[A comprehensive list of all crev users on web.crev.dev](https://web.crev.dev/rust-reviews/reviewers/)
 
 Click on the author's name to open more details, including the commands to fetch the repo and add author to trusted.  
 
