@@ -56,6 +56,6 @@ Click on the author's name to open more details, including the commands to fetch
 * `https://github.com/tokcum/crev-proofs` # [link](https://github.com/tokcum/crev-proofs)
 * `https://github.com/yvt/crev-proofs` # [link](https://github.com/yvt/crev-proofs)
 * `https://github.com/derekdreery/crev-proofs` # [link](https://github.com/derekdreery/crev-proofs)
-
+* `https://ash.radicle.garden/zZbBDS6L52The3V6RBqfGtxgKkGa.git` # [link](https://app.radicle.xyz/nodes/ash.radicle.garden/rad:zZbBDS6L52The3V6RBqfGtxgKkGa)
 
 Additionally, we now get [a list of all people who forked the `crev-proofs` template on GitHub](https://github.com/crev-dev/crev-proofs/network/members) (and [on GitLab](https://gitlab.com/crev-dev/crev-proofs/-/forks)).
