@@ -15,7 +15,6 @@ cargo crev trust --level medium https://github.com/dpc/crev-proofs https://githu
 You can also quickly discover and list other users with:
 
 ```bash
-cargo crev repo fetch url https://gitlab.com/crev-dev/auto-crev-proofs
 cargo crev repo fetch all
 cargo crev id query all
 ```
